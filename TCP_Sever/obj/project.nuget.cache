@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "osuiEZLMLHY=",
+  "success": true,
+  "projectFilePath": "D:\\桌面\\中昌\\TCP_Sever\\TCP_Sever\\TCP_Sever.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hardship\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\hardship\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\hardship\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\hardship\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

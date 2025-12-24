@@ -1,0 +1,14 @@
+D:\桌面\中昌\TCP_Sever\TCP_Sever\bin\Debug\net8.0-windows\TCP_Sever.exe
+D:\桌面\中昌\TCP_Sever\TCP_Sever\bin\Debug\net8.0-windows\TCP_Sever.deps.json
+D:\桌面\中昌\TCP_Sever\TCP_Sever\bin\Debug\net8.0-windows\TCP_Sever.runtimeconfig.json
+D:\桌面\中昌\TCP_Sever\TCP_Sever\bin\Debug\net8.0-windows\TCP_Sever.dll
+D:\桌面\中昌\TCP_Sever\TCP_Sever\bin\Debug\net8.0-windows\TCP_Sever.pdb
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.GeneratedMSBuildEditorConfig.editorconfig
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.AssemblyInfoInputs.cache
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.AssemblyInfo.cs
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.csproj.CoreCompileInputs.cache
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.dll
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\refint\TCP_Sever.dll
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.pdb
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\TCP_Sever.genruntimeconfig.cache
+D:\桌面\中昌\TCP_Sever\TCP_Sever\obj\Debug\net8.0-windows\ref\TCP_Sever.dll
